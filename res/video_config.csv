@@ -1,0 +1,5 @@
+id,注释,视频fullpath,起始时间,结束时间,自动成环,是否loop,左右反转
+1,跑步动画示例,res/20260323/跑步.mp4,0,5,FALSE,TRUE,FALSE
+2,爆炸动画,res/20260323/爆炸.mp4,0,5,FALSE,TRUE,FALSE
+3,爆炸加燃烧,res/20260323/爆炸加燃烧.mp4,0,0,FALSE,TRUE,FALSE
+4,移动射击,res/20260323/移动射击.mp4,0,0,FALSE,TRUE,FALSE

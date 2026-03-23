@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip --version)",
+      "Bash(py --version)",
+      "Bash(py -m pip --version)",
+      "Bash(python3 -m pip --version)",
+      "Bash(where ffmpeg:*)",
+      "Bash(winget --version)",
+      "Bash(choco --version)"
+    ]
+  }
+}

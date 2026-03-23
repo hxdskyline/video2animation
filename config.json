@@ -1,0 +1,10 @@
+{
+    "fps": 10,
+    "supported_formats": [".mp4", ".avi", ".mov", ".mkv", ".webm"],
+    "protected_paths": ["demo"],
+    "atlas": {
+        "max_size": 2048,
+        "padding": 0
+    },
+    "spine_version": "3.8"
+}

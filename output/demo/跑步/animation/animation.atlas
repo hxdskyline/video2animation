@@ -1,0 +1,104 @@
+
+animation.png
+size: 8342,2246
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+frame_0
+  rotate: false
+  xy: 2, 2
+  size: 832, 1120
+  orig: 832, 1120
+  offset: 0, 0
+  index: -1
+frame_1
+  rotate: false
+  xy: 836, 2
+  size: 832, 1120
+  orig: 832, 1120
+  offset: 0, 0
+  index: -1
+frame_2
+  rotate: false
+  xy: 1670, 2
+  size: 832, 1120
+  orig: 832, 1120
+  offset: 0, 0
+  index: -1
+frame_3
+  rotate: false
+  xy: 2504, 2
+  size: 832, 1120
+  orig: 832, 1120
+  offset: 0, 0
+  index: -1
+frame_4
+  rotate: false
+  xy: 3338, 2
+  size: 832, 1120
+  orig: 832, 1120
+  offset: 0, 0
+  index: -1
+frame_5
+  rotate: false
+  xy: 4172, 2
+  size: 832, 1120
+  orig: 832, 1120
+  offset: 0, 0
+  index: -1
+frame_6
+  rotate: false
+  xy: 5006, 2
+  size: 832, 1120
+  orig: 832, 1120
+  offset: 0, 0
+  index: -1
+frame_7
+  rotate: false
+  xy: 5840, 2
+  size: 832, 1120
+  orig: 832, 1120
+  offset: 0, 0
+  index: -1
+frame_8
+  rotate: false
+  xy: 6674, 2
+  size: 832, 1120
+  orig: 832, 1120
+  offset: 0, 0
+  index: -1
+frame_9
+  rotate: false
+  xy: 7508, 2
+  size: 832, 1120
+  orig: 832, 1120
+  offset: 0, 0
+  index: -1
+frame_10
+  rotate: false
+  xy: 2, 1124
+  size: 832, 1120
+  orig: 832, 1120
+  offset: 0, 0
+  index: -1
+frame_11
+  rotate: false
+  xy: 836, 1124
+  size: 832, 1120
+  orig: 832, 1120
+  offset: 0, 0
+  index: -1
+frame_12
+  rotate: false
+  xy: 1670, 1124
+  size: 832, 1120
+  orig: 832, 1120
+  offset: 0, 0
+  index: -1
+frame_13
+  rotate: false
+  xy: 2504, 1124
+  size: 832, 1120
+  orig: 832, 1120
+  offset: 0, 0
+  index: -1
